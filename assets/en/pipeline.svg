@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+<defs>
+  <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#111821" stroke-width="1"/></pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b0f14" stop-opacity="1"/><stop offset="0.55" stop-color="#0b0f14" stop-opacity="0.6"/><stop offset="1" stop-color="#0b0f14" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="1200" height="300" rx="14"/></clipPath>
+</defs>
+<style>.flow{stroke-dasharray:4 5;animation:f 1.2s linear infinite}@keyframes f{to{stroke-dashoffset:-18}}</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="300" fill="#0b0f14"/>
+<rect width="1200" height="300" fill="url(#g)"/>
+<rect x="26.0" y="70" width="196" height="132" rx="10" fill="#0d131a" stroke="#1e2631"/>
+<text x="44.0" y="100" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace" font-size="12" fill="#5b6572" letter-spacing="1.5">01</text>
+<text x="44.0" y="134" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e6edf3">Sources</text>
+<text x="44.0" y="162" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">ERP · banks · tax filings</text>
+<text x="44.0" y="182" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">Excel, CSV, PDF</text>
+<line x1="228.0" y1="136.0" x2="256.0" y2="136.0" stroke="#5b6572" stroke-width="1.5" class="flow"/>
+<path d="M252.0 132.0 l5 4 l-5 4" stroke="#5b6572" stroke-width="1.5" fill="none"/>
+<rect x="264.0" y="70" width="196" height="132" rx="10" fill="#0d131a" stroke="#1e2631"/>
+<text x="282.0" y="100" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace" font-size="12" fill="#5b6572" letter-spacing="1.5">02</text>
+<text x="282.0" y="134" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e6edf3">Validation</text>
+<text x="282.0" y="162" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">entity · account</text>
+<text x="282.0" y="182" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">period · currency</text>
+<line x1="466.0" y1="136.0" x2="494.0" y2="136.0" stroke="#5b6572" stroke-width="1.5" class="flow"/>
+<path d="M490.0 132.0 l5 4 l-5 4" stroke="#5b6572" stroke-width="1.5" fill="none"/>
+<rect x="502.0" y="70" width="196" height="132" rx="10" fill="#0f1a14" stroke="#2ea043"/>
+<text x="520.0" y="100" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace" font-size="12" fill="#3fb950" letter-spacing="1.5">03</text>
+<text x="520.0" y="134" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e6edf3">Engine</text>
+<text x="520.0" y="162" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">deterministic</text>
+<text x="520.0" y="182" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">matching and math</text>
+<line x1="704.0" y1="136.0" x2="732.0" y2="136.0" stroke="#5b6572" stroke-width="1.5" class="flow"/>
+<path d="M728.0 132.0 l5 4 l-5 4" stroke="#5b6572" stroke-width="1.5" fill="none"/>
+<rect x="740.0" y="70" width="196" height="132" rx="10" fill="#0d131a" stroke="#1e2631"/>
+<text x="758.0" y="100" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace" font-size="12" fill="#5b6572" letter-spacing="1.5">04</text>
+<text x="758.0" y="134" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e6edf3">AI Review</text>
+<text x="758.0" y="162" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">interprets, drafts</text>
+<text x="758.0" y="182" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">and flags risk</text>
+<line x1="942.0" y1="136.0" x2="970.0" y2="136.0" stroke="#5b6572" stroke-width="1.5" class="flow"/>
+<path d="M966.0 132.0 l5 4 l-5 4" stroke="#5b6572" stroke-width="1.5" fill="none"/>
+<rect x="978.0" y="70" width="196" height="132" rx="10" fill="#0d131a" stroke="#1e2631"/>
+<text x="996.0" y="100" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace" font-size="12" fill="#5b6572" letter-spacing="1.5">05</text>
+<text x="996.0" y="134" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#e6edf3">Workpaper</text>
+<text x="996.0" y="162" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">traceable Excel</text>
+<text x="996.0" y="182" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">ready for sign-off</text>
+<text x="600.0" y="232" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace" font-size="11" fill="#3fb950" text-anchor="middle" letter-spacing="1.5">SINGLE SOURCE OF TRUTH</text>
+<text x="838.0" y="232" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace" font-size="11" fill="#5b6572" text-anchor="middle" letter-spacing="1.5">NEVER CALCULATES</text>
+<text x="26.0" y="40" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace" font-size="12" fill="#5b6572" letter-spacing="2.5">HOW EVERY AGENT IS BUILT</text>
+<text x="600.0" y="276" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e" text-anchor="middle">If a source does not match the entity, account or period, the agent stops before matching anything.</text>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="14" stroke="#1e2631"/>
+</svg>
